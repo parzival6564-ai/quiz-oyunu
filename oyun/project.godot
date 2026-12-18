@@ -1,0 +1,45 @@
+; Engine configuration file.
+; Godot 4.7 - Kegel Bilgi Yarismasi
+
+config_version=5
+
+[application]
+
+config/name="Kegel Bilgi Yarışması"
+config/description="5 soruluk Kegel bilgi yarışması"
+config/version="1.0.0"
+run/main_scene="res://sahneler/Ana.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/quit_on_go_back=false
+boot_splash/bg_color=Color(0.2627, 0.1333, 0.5451, 1)
+boot_splash/show_image=false
+config/icon="res://varliklar/gorsel/ikon.png"
+
+[autoload]
+
+Ses="*res://betikler/ses.gd"
+
+[display]
+
+window/size/viewport_width=1344
+window/size/viewport_height=756
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=0
+window/energy_saving/keep_screen_on=true
+
+[gui]
+
+theme/custom_font="res://varliklar/font/Inter-Bold.ttf"
+common/drop_mouse_on_gui_input_disabled=true
+
+[input_devices]
+
+pointing/emulate_mouse_from_touch=true
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.2627, 0.1333, 0.5451, 1)

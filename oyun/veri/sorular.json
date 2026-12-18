@@ -1,0 +1,31 @@
+{
+  "soru_suresi": 30,
+  "dogru_puani": 250,
+  "sorular": [
+    {
+      "soru": "Kegel egzersizi hangi kasları güçlendirir?",
+      "siklar": ["Pelvik taban kasları", "Karın kasları", "Kalça kasları", "Uyluk iç kasları"],
+      "dogru": 0
+    },
+    {
+      "soru": "Doğru kasları nasıl bulursunuz?",
+      "siklar": ["Tuvalette ıkınır gibi aşağı doğru iterek", "Gaz kaçırmamak için sıkar gibi kasarak", "Karnı içeri çekip nefesi tutarak", "Bacakları birbirine sıkıca bastırarak"],
+      "dogru": 1
+    },
+    {
+      "soru": "Egzersiz sırasında nasıl davranmalısınız?",
+      "siklar": ["Kasılma boyunca nefesimi tutmalıyım", "Karın ve kalça kaslarımı da birlikte sıkmalıyım", "Normal nefes alıp karın, kalça ve bacakları gevşek tutmalıyım", "Kasarken aşağı doğru ıkınmalıyım"],
+      "dogru": 2
+    },
+    {
+      "soru": "Bir kasılma ve gevşeme nasıl yapılmalıdır?",
+      "siklar": ["Gevşemeden art arda kasmalıyım", "İlk günden 30 saniye kasılı tutmalıyım", "Sadece kasmaya odaklanıp gevşemeyi atlamalıyım", "3-5 saniye kasıp aynı süre gevşemeli, zamanla 10 saniyeye çıkmalıyım"],
+      "dogru": 3
+    },
+    {
+      "soru": "Egzersizler ne sıklıkla yapılmalı ve sonuç ne zaman beklenmelidir?",
+      "siklar": ["Günde 3 set, sette yaklaşık 10 tekrar; etki genellikle 6-12 haftada görülür", "Haftada bir kez; etki hemen görülür", "Gün boyu yorulana kadar; etki 2 günde görülür", "Sadece idrar kaçırdığımda; etki aynı gün görülür"],
+      "dogru": 0
+    }
+  ]
+}
